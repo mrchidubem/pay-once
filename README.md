@@ -16,7 +16,7 @@ This is the idea behind payouts in [Ajo](https://github.com/mrchidubem/ajo), my 
 ```sh
 git clone https://github.com/mrchidubem/pay-once && cd pay-once
 npm install
-npm run example        # Node 22.18 or newer; it starts its own PostgreSQL
+npm run example        # Node 22.18 or newer; it starts its own PostgreSQL, which can take a minute
 ```
 
 ```
